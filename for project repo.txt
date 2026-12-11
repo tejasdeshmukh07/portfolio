@@ -1,0 +1,38 @@
+you better known my 2 project give me the repo for those
+Yes, I know your two portfolio projects:
+
+1. Flight Reservation Microservices Application
+
+Docker, Kubernetes, Git, GitHub
+
+Booking, Authentication, Payment, Notification services
+
+API Gateway, Deployments, Services, ConfigMaps, HPA
+
+2. EASY CRUD – Three-Tier Application
+
+React, Node.js, MySQL
+
+Docker, Docker Compose, Linux, Git
+
+Frontend, Backend and Database architecture
+
+Important: You haven't shared the actual GitHub repository URLs for these projects yet, so I don't want to give you fake links.
+
+Here are suggested repository names you can use:
+
+Project
+
+Suggested GitHub repository
+
+Flight Reservation
+
+flight-reservation-microservices
+
+EASY CRUD
+
+easy-crud-three-tier-app
+
+Your GitHub profile: tejasdeshmukh07
+
+Have you already uploaded both projects to GitHub, or do you want to create new repositories for
